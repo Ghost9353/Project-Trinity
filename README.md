@@ -1,8 +1,19 @@
 # Project Trinity
 
-[Project website](https://project-trinity-lab.enthusiasticherring32.chatgpt.site) · [Project brief](https://project-trinity-lab.enthusiasticherring32.chatgpt.site/Trinity-Brief.pdf) · [Run the baseline](benchmark/README.md)
+[Project website](https://project-trinity-lab.enthusiasticherring32.chatgpt.site) · [Project brief](https://project-trinity-lab.enthusiasticherring32.chatgpt.site/Trinity-Brief.pdf) · [Hardware proposal](https://project-trinity-lab.enthusiasticherring32.chatgpt.site/Trinity-Sponsorship.pdf) · [Roadmap](ROADMAP.md)
 
 I’m Nathan Gregg, a field service technician in Mississippi. I’m building three local assistants called Shadow, Nova and Rasputin. I want to see whether a question about a parts list can get a quick answer while two other jobs are running.
+
+## Run the benchmark
+
+[Download 1.1 RC](https://project-trinity-lab.enthusiasticherring32.chatgpt.site/Trinity-Baseline-1.1-RC.zip) · [Read the source](benchmark/1.1-rc) · [Compare two summaries](https://project-trinity-lab.enthusiasticherring32.chatgpt.site/compare.html)
+
+Extract the ZIP on each PC. Start Ollama, choose a local text model installed on both systems and run `Run-Baseline.cmd` on Windows or `python baseline.py` from the extracted folder. Use Python 3.11 or newer. Keep each results folder separate.
+
+## Changes
+
+- **1.1 release candidate** adds individual timing for Nova, prompt token counts, decode speed, a model memory snapshot after warm-up and a draft Markdown report. Validation to date uses simulated responses.
+- **[1.0](benchmark/README.md)** records queue-inclusive wait times and whole-batch completion times.
 
 ## First experiment
 
@@ -14,5 +25,7 @@ The baseline sends a service summary, a parts count and a Python review to one i
 | Desktop | Radeon RX 9070 XT | 32 GB |
 
 [Reporting template](REPORT.md) · [Nathan on GitHub](https://github.com/Ghost9353)
+
+Hardware evaluation inquiries go to [projecttrinitylab@gmail.com](mailto:projecttrinitylab@gmail.com).
 
 This repository contains the public test harness and research notes. The full application, credentials, conversations and logs stay private. Any equipment support will be identified alongside published results.
