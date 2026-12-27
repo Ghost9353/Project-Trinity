@@ -4,6 +4,13 @@
 
 I’m Nathan Gregg, a field service technician in Mississippi. I’m building three local assistants called Shadow, Nova and Rasputin. I want to see whether a question about a parts list can get a quick answer while two other jobs are running.
 
+## Watch the experiment
+
+- [One local AI, three jobs](https://youtu.be/QDnIbeM3MKU) · 42 seconds. See why the wait for Nova’s first words can tell a different story from the time it takes to finish all three jobs. The clocks illustrate the method. Hardware results are pending.
+- [Which list breaks this Python function?](https://www.youtube.com/shorts/IuQmJ5gbYSY) · 27 seconds. Try Rasputin’s code review question with `[0]` and `[]` before the answer appears.
+
+On the [Project Trinity AI Lab channel](https://www.youtube.com/@TrinityLabGregg), tell me which model you ran and whether Nova started answering sooner with the jobs queued or submitted together. Please keep raw logs and personal details private.
+
 ## Run the benchmark
 
 [Download 1.1 RC](https://project-trinity-lab.enthusiasticherring32.chatgpt.site/Trinity-Baseline-1.1-RC.zip) · [Read the source](benchmark/1.1-rc) · [Compare two summaries](https://project-trinity-lab.enthusiasticherring32.chatgpt.site/compare.html)
