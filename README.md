@@ -8,7 +8,7 @@ I’m Nathan Gregg, a field service technician in Mississippi. I’m building th
 
 Three AI governors ran the same valley for **six simulated years**. Nova led five years straight. Rasputin closed a 38-point gap and tied Nova at 586. Shadow finished at 479 after 18 consecutive harvests. A fixed replay shows how the last chance to tie came in October of Year 5.
 
-[Explore the campaign](https://project-trinity-lab.enthusiasticherring32.chatgpt.site/#campaign) · [All 216 decisions](reports/frontier/8384/campaign/months.csv) · [Run the replay](reports/frontier/8384/campaign/verify.py)
+[Watch the 6:13 documentary](https://youtu.be/_1YrSh6rlgY) · [Explore the campaign](https://project-trinity-lab.enthusiasticherring32.chatgpt.site/#campaign) · [All 216 decisions](reports/frontier/8384/campaign/months.csv) · [Run the replay](reports/frontier/8384/campaign/verify.py)
 
 ## [Frontier · Why did the town with the most food finish last?](reports/frontier/8384/)
 

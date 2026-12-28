@@ -2,7 +2,7 @@
 
 **When did Shadow lose the chance to tie?** In this campaign the last possible start was October of Year 5. The decisive constraint was time. Westhaven could feed everyone, but fifteen construction and research projects still stood between the town and a perfect score.
 
-[Explore the six years](https://project-trinity-lab.enthusiasticherring32.chatgpt.site/#campaign) · [Original Year 1 study](../) · [Project Trinity](../../../../)
+[Watch the six-year documentary](https://youtu.be/_1YrSh6rlgY) · [Explore the six years](https://project-trinity-lab.enthusiasticherring32.chatgpt.site/#campaign) · [Original Year 1 study](../) · [Project Trinity](../../../../)
 
 ## Recorded results
 
