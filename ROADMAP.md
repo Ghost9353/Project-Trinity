@@ -7,17 +7,21 @@
 
 ## [Report 001 · Consumer Radeon systems](reports/001/)
 
-Published December 27, 2026. Both PCs ran ten paired rounds with the same Qwen2.5 Coder 7B model and Ollama 0.40.26. The AM4 server finished each three-job batch in about half the time the AM5 desktop took at the median. The PCs also differed in CPU, memory, driver and Windows build.
+Published December 27, 2026. Both PCs ran ten paired rounds with the same Qwen2.5 Coder 7B model and Ollama 0.40.26. The original AM4 median queued time was about half the AM5 time. [Three AM5 reruns](reports/001/reruns/) narrowed the difference to 39–56 ms. The PCs also differed in CPU, memory, driver and Windows build.
 
-The next question is whether giving the parts request priority reduces the wait for Nova without delaying the other jobs. That test can run on the existing hardware.
+The priority test is under review. The next timing comparison will measure all eight ways to assign three jobs to two PCs.
+
+## [Frontier · A recorded workload](reports/frontier/8384/)
+
+This case covers twelve months in the River valley. The checker reconstructs 36 public starting positions for hardware tests. Future comparisons will hold these inputs fixed, record time to the first valid decision, track failed attempts and disclose model placement. A rematch that lets decisions change is a separate experiment.
 
 ## Proposed follow-up studies
 
 | Equipment | Experiment | What to measure |
 | --- | --- | --- |
-| 32 GB GPU | Swap cards in one host and increase the length of fictional service logs | Memory placement, time to first visible text and failures |
-| 128 GB mini PC | Move the parts question to a dedicated machine | Client wait for Nova, answer correctness and overall batch time |
-| 10 GbE network storage | Compare local reuse with one or two simultaneous model copies | Transfer, checksum validation and load time separately |
+| 32 GB GPU | Swap cards in one host and vary how many earlier Frontier turns each governor sees | Memory placement, time to first text and first valid order, failures |
+| 128 GB mini PC | Move Nova to a dedicated machine and replay the same 12 months of starting positions | Wait for a valid Nova order, failed attempts and overall batch time |
+| 10 GbE network storage | Compare local reuse with one or two simultaneous model copies | Transfer, file verification, model load and time to first valid order |
 
 These studies depend on equipment availability. No manufacturer endorsement is implied.
 

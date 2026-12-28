@@ -2,7 +2,9 @@
 
 **Three local AI jobs on two PCs** · Nathan Gregg · December 27, 2026
 
-The AM4 server used about half the time the AM5 desktop needed for three short jobs on the same local model. On AM4, submitting all three requests together reduced the median batch time by about 25 ms. The median wait for the first words of Nova’s parts answer rose by about 427 ms. Nova started answering last in six of ten batches submitted together and three of ten queued batches.
+> **[Follow-up with three AM5 reruns](reruns/)** · The large gap described below was specific to the original sessions. The repeat AM5 queued medians were 0.9004–0.9170 seconds. The original data remain available for comparison.
+
+In these two sessions, the AM4 server used about half the time the AM5 desktop needed for three short jobs on the same local model. On AM4, submitting all three requests together reduced the median batch time by about 25 ms. The median wait for the first words of Nova’s parts answer rose by about 427 ms. Nova started answering last in six of ten batches submitted together and three of ten queued batches.
 
 [Two-page report](Trinity-Report-001.pdf) · [Batch timings and response order](batches.csv) · [Test protocol and source](https://github.com/Ghost9353/Project-Trinity/tree/main/benchmark/1.1-rc)
 

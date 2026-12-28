@@ -4,14 +4,23 @@
 
 I’m Nathan Gregg, a field service technician in Mississippi. I’m building three local assistants called Shadow, Nova and Rasputin. I want to see whether a question about a parts list can get a quick answer while two other jobs are running.
 
+## [Frontier · Why did the town with the most food finish last?](reports/frontier/8384/)
+
+Three AI governors made 36 decisions across one simulated year. Shadow stored 442 food. Nova built homes in March, took the lead by one point and finished 29 ahead of Rasputin. The same records also supply 36 inputs for a future hardware comparison.
+
+[Watch the Frontier match recap](https://youtu.be/dZoIYPwukJ0) · [Check the saved orders](reports/frontier/8384/orders.csv) · [Recalculate the scores](reports/frontier/8384/verify.py)
+
 ## [Report 001 · Three local AI jobs on two PCs](reports/001/)
 
 On my AM4 server, sending all three jobs together shaved **25 ms** off the median time to finish the batch. I waited **427 ms longer** for Nova to start answering the parts question. On my AM5 desktop that wait changed by just 8 ms. All 120 measured requests finished normally across both PCs.
 
 [Read the report (PDF)](reports/001/Trinity-Report-001.pdf) · [Inspect the 40 batches](reports/001/batches.csv) · [Download the report and data (ZIP)](https://project-trinity-lab.enthusiasticherring32.chatgpt.site/Trinity-Report-001-Data.zip)
 
+**[AM5 follow-up](reports/001/reruns/)** · The original slowdown did not repeat. The median queued batch took 0.9004–0.9170 seconds in three repeat sessions, compared with 1.7817 seconds in the original.
+
 ## Watch the experiment
 
+- [My local AI finished sooner. Why did I wait 427 ms longer?](https://youtu.be/XHg0p8f5ekk) · See the original Report 001 result for Nova’s first words. [Read the follow-up](reports/001/reruns/) for the repeat sessions on AM5.
 - [One local AI, three jobs](https://youtu.be/QDnIbeM3MKU) · 42 seconds. See why the wait for Nova’s first words can tell a different story from the time it takes to finish all three jobs. The clocks illustrate the method.
 - [Which list breaks this Python function?](https://www.youtube.com/shorts/IuQmJ5gbYSY) · 27 seconds. Try Rasputin’s code review question with `[0]` and `[]` before the answer appears.
 
