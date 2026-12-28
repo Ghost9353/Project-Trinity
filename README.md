@@ -4,9 +4,15 @@
 
 I’m Nathan Gregg, a field service technician in Mississippi. I’m building three local assistants called Shadow, Nova and Rasputin. I want to see whether a question about a parts list can get a quick answer while two other jobs are running.
 
+## [Report 001 · Three local AI jobs on two PCs](reports/001/)
+
+On my AM4 server, sending all three jobs together shaved **25 ms** off the median time to finish the batch. I waited **427 ms longer** for Nova to start answering the parts question. On my AM5 desktop that wait changed by just 8 ms. All 120 measured requests finished normally across both PCs.
+
+[Read the report (PDF)](reports/001/Trinity-Report-001.pdf) · [Inspect the 40 batches](reports/001/batches.csv) · [Download the report and data (ZIP)](https://project-trinity-lab.enthusiasticherring32.chatgpt.site/Trinity-Report-001-Data.zip)
+
 ## Watch the experiment
 
-- [One local AI, three jobs](https://youtu.be/QDnIbeM3MKU) · 42 seconds. See why the wait for Nova’s first words can tell a different story from the time it takes to finish all three jobs. The clocks illustrate the method. Hardware results are pending.
+- [One local AI, three jobs](https://youtu.be/QDnIbeM3MKU) · 42 seconds. See why the wait for Nova’s first words can tell a different story from the time it takes to finish all three jobs. The clocks illustrate the method.
 - [Which list breaks this Python function?](https://www.youtube.com/shorts/IuQmJ5gbYSY) · 27 seconds. Try Rasputin’s code review question with `[0]` and `[]` before the answer appears.
 
 On the [Project Trinity AI Lab channel](https://www.youtube.com/@TrinityLabGregg), tell me which model you ran and whether Nova started answering sooner with the jobs queued or submitted together. Please keep raw logs and personal details private.
@@ -19,12 +25,12 @@ Extract the ZIP on each PC. Start Ollama, choose a local text model installed on
 
 ## Changes
 
-- **1.1 release candidate** adds individual timing for Nova, prompt token counts, decode speed, a model memory snapshot after warm-up and a draft Markdown report. Validation to date uses simulated responses.
+- **1.1 release candidate** adds individual timing for Nova, prompt token counts, decode speed, a model memory snapshot after warm-up and a draft Markdown report. [Report 001](reports/001/) uses this version on both PCs.
 - **[1.0](benchmark/README.md)** records queue-inclusive wait times and whole-batch completion times.
 
 ## First experiment
 
-The baseline sends a service summary, a parts count and a Python review to one installed model. It compares a queue with simultaneous submission. Run the same model digest on both machines. Check wait times, total batch times and failure counts together. Results are pending. The prompts are fictional and the runner does not connect to my private assistants.
+The baseline sends a service summary, a parts count and a Python review to one installed model. It compares a queue with simultaneous submission. Run the same model digest on both machines. Check wait times, total batch times and failure counts together. The prompts are fictional and the runner does not connect to my private assistants.
 
 | Machine | Graphics | System memory |
 | --- | --- | --- |

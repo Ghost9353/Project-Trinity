@@ -1,0 +1,24 @@
+{
+  "protocol": "1.1",
+  "model": "qwen2.5-coder:7b",
+  "digest": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+  "ollama": "0.40.25",
+  "rounds": 10,
+  "warm_model_vram_bytes": 4748056984,
+  "queued": {
+    "median_decode_tokens_s": 123.76849999999999,
+    "median_nova_wait_s": 0.3402,
+    "complete_batches": 10,
+    "failed_requests": 0,
+    "median_batch_s": 0.88185,
+    "median_wait_s": 0.3402
+  },
+  "together": {
+    "median_decode_tokens_s": 123.60149999999999,
+    "median_nova_wait_s": 0.52565,
+    "complete_batches": 10,
+    "failed_requests": 0,
+    "median_batch_s": 0.84955,
+    "median_wait_s": 0.3997
+  }
+}

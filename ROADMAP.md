@@ -3,11 +3,13 @@
 ## Available today
 
 - [Baseline 1.0](benchmark/README.md) compares queued and simultaneous requests on one local model.
-- [Baseline 1.1 release candidate](benchmark/1.1-rc/README.md) adds a separate wait time for Nova, a snapshot of model VRAM after warm-up, prompt token counts, decode speed and a draft report. Automated checks use simulated replies. Physical measurements are pending.
+- [Baseline 1.1 release candidate](benchmark/1.1-rc/README.md) adds a separate wait time for Nova, a snapshot of model VRAM after warm-up, prompt token counts, decode speed and a draft report. Automated checks use simulated replies.
 
-## Report 001 • Consumer Radeon systems
+## [Report 001 · Consumer Radeon systems](reports/001/)
 
-Run ten paired rounds on the server and desktop with the same model digest. Compare median wait for first visible text, Nova's wait and time to finish each batch. Record errors, truncation and driver versions. Differences reflect the entire system. Publish only reviewed results with equipment disclosures.
+Published December 27, 2026. Both PCs ran ten paired rounds with the same Qwen2.5 Coder 7B model and Ollama 0.40.26. The AM4 server finished each three-job batch in about half the time the AM5 desktop took at the median. The PCs also differed in CPU, memory, driver and Windows build.
+
+The next question is whether giving the parts request priority reduces the wait for Nova without delaying the other jobs. That test can run on the existing hardware.
 
 ## Proposed follow-up studies
 
