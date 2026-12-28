@@ -11,6 +11,10 @@ Published December 27, 2026. Both PCs ran ten paired rounds with the same Qwen2.
 
 The priority test is under review. The next timing comparison will measure all eight ways to assign three jobs to two PCs.
 
+## [Frontier · Six-year campaign](reports/frontier/8384/campaign/)
+
+The public replay now checks 216 monthly decisions and 18 year-end town records. Nova and Rasputin tied at 586. Fixed project substitutions show how much earlier Shadow needed to build. A proposed follow-up would give each governor identical starting conditions and vary whether the next project's score gain is visible.
+
 ## [Frontier · A recorded workload](reports/frontier/8384/)
 
 This case covers twelve months in the River valley. The checker reconstructs 36 public starting positions for hardware tests. Future comparisons will hold these inputs fixed, record time to the first valid decision, track failed attempts and disclose model placement. A rematch that lets decisions change is a separate experiment.

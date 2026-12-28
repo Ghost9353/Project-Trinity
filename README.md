@@ -4,6 +4,12 @@
 
 I’m Nathan Gregg, a field service technician in Mississippi. I’m building three local assistants called Shadow, Nova and Rasputin. I want to see whether a question about a parts list can get a quick answer while two other jobs are running.
 
+## [Frontier · When did Shadow lose the chance to tie?](reports/frontier/8384/campaign/)
+
+Three AI governors ran the same valley for **six simulated years**. Nova led five years straight. Rasputin closed a 38-point gap and tied Nova at 586. Shadow finished at 479 after 18 consecutive harvests. A fixed replay shows how the last chance to tie came in October of Year 5.
+
+[Explore the campaign](https://project-trinity-lab.enthusiasticherring32.chatgpt.site/#campaign) · [All 216 decisions](reports/frontier/8384/campaign/months.csv) · [Run the replay](reports/frontier/8384/campaign/verify.py)
+
 ## [Frontier · Why did the town with the most food finish last?](reports/frontier/8384/)
 
 Three AI governors made 36 decisions across one simulated year. Shadow stored 442 food. Nova built homes in March, took the lead by one point and finished 29 ahead of Rasputin. The same records also supply 36 inputs for a future hardware comparison.

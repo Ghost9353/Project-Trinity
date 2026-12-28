@@ -1,5 +1,7 @@
 # Frontier · River valley · Seed 8384
 
+[Continue to Years 1–6](campaign/) for the full campaign, its 216 decisions and the fixed replays. This original report covers Year 1.
+
 Shadow finished with 442 food and the lowest score. [Watch the match recap](https://youtu.be/dZoIYPwukJ0) to see where Nova pulled ahead.
 
 In this Project Trinity match, a town gets one point per three units of food, up to 20 points. **All three towns passed the 60-food cap.** Shadow picked Harvest in every month from July through December. Nova expanded housing in March, finished with six more residents than Shadow and completed five research levels. That earned Nova 18 extra points for residents and 40 extra points for research.
