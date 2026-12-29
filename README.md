@@ -4,6 +4,16 @@
 
 I’m Nathan Gregg, a field service technician in Mississippi. I’m building three local assistants called Shadow, Nova and Rasputin. I want to see whether a question about a parts list can get a quick answer while two other jobs are running.
 
+## [Frontier Origins · Day 300 interim findings](reports/frontier/8384/origins/)
+
+Three local 27B models directed a new settlement simulation. At day 300, the valley had 23 residents and eight households. Highridge suffered a food crisis; our fixed-order analysis tested 1,920 scenarios. Four combined aid-and-construction scenarios prevented all three recorded simulated deaths. The day-525 checkpoint is pending.
+
+[Explore the data and limitations](reports/frontier/8384/origins/) · [Download the replay matrix](reports/frontier/8384/origins/Highridge-8384-Replays.csv) · [Check the published table](reports/frontier/8384/origins/verify.py)
+
+## [Report 002 · Giving Nova priority](reports/002/)
+
+In the scripted queue test, Nova started answering sooner in all 16 paired comparisons where she moved forward. Median paired first-text gains were 374 ms on AM4 and 393 ms on AM5; whole-batch changes were about 6 ms later on both systems. These are preliminary timing results, not measures of answer quality.
+
 ## [Frontier · When did Shadow lose the chance to tie?](reports/frontier/8384/campaign/)
 
 Three AI governors ran the same valley for **six simulated years**. Nova led five years straight. Rasputin closed a 38-point gap and tied Nova at 586. Shadow finished at 479 after 18 consecutive harvests. A fixed replay shows how the last chance to tie came in October of Year 5.

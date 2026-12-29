@@ -1,0 +1,3 @@
+system,pairs,requests,nova_standard_median_first_text_ms,nova_priority_median_first_text_ms,nova_median_paired_first_text_change_ms,shadow_median_paired_first_text_change_ms,rasputin_median_paired_first_text_change_ms,batch_median_paired_completion_change_ms
+AM4,12,72,442.50,58.25,-373.85,55.55,63.25,6.30
+AM5,12,72,441.00,48.45,-393.35,66.30,78.25,6.40

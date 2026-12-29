@@ -1,0 +1,4 @@
+founder,settlement,day,residents,households,food_days,health,trust,deaths,calls,applied,median_reply_seconds,median_generation_tokens_per_second
+Shadow,Westhaven,300,7,3,19,100,46,0,41,39,121.2,36.2
+Nova,Highridge,300,7,1,9,98,47,3,45,39,69.3,65.4
+Rasputin,Reedbank,300,9,4,42,100,89,0,41,36,163.7,34.6
