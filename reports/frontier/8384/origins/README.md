@@ -1,6 +1,25 @@
-# Frontier Origins · Seed 8384 · Day 300 checkpoint
+# Frontier Origins · Seed 8384
 
-**Interim research note — December 29, 2026.** This is a new daily simulation (Origins, Classic 1.1 rules), not a continuation or rescore of the [monthly campaign](../campaign/). The live world continues toward day 525; the final report is not published here.
+## [Three Minds, One Valley · Day 697](day-697/)
+
+The day 525 census is complete. Only 11 of the 23 people present on day 300 survived to that census, even as the total population rose to 29. The recorded valley first reached 24/24 on day 573. Its first food gift followed on day 649.
+
+The follow-up compares 192 garden timing paths and 729 winter gift patterns. The same 14 residents died in every gift pattern. Changing two day 322 duties to Build prevented all winter deaths in a fixed replay. No live orders were changed. The final assessment is due on day 1,095.
+
+[Report (PDF)](day-697/Three-Minds-One-Valley-Day-697.pdf) · [Explore the replays](https://project-trinity-lab.enthusiasticherring32.chatgpt.site/#origins) · [Published data and checker](day-697/) · [Next experiment](day-697/NEXT.md)
+
+| Measure | Day 300 | Day 525 | Day 697 |
+| --- | ---: | ---: | ---: |
+| Residents | 23 | 29 | 31 |
+| Partnered households | 8 | 8 | 11 |
+| Living valley-born children | 0 | 2 | 4 |
+| Camps with seven days of food | 3 | 3 | 3 |
+| Food gifts since founding | 0 | 0 | 1 |
+| Founding goals met | 21/24 | 23/24 | 24/24 |
+
+## Day 300 baseline
+
+The original checkpoint below covers only days 0–300 of this daily simulation. It is separate from the [monthly campaign](../campaign/). The [original interim note](https://github.com/Ghost9353/Project-Trinity/blob/461733610b91ac020f609d32f8340e3ce07d66e0/reports/frontier/8384/origins/README.md) and its 1,920-case matrix remain available.
 
 ## Recorded world
 
@@ -58,16 +77,3 @@ A single gift delayed the three original deaths by ten days (to day 198). The fi
 - The original internal audit reported that all 16 export files matched the offline baseline replay byte for byte. This public snapshot includes the derived scenario table, not the private save, original prompts, journals or runtime logs.
 - Run `python verify.py` from this directory (Python 3.11+, standard library only). It checks the exact CSV hash, the complete scenario grid, donor outcomes and the four successful cases. It audits the published table; it does not rerun the simulation engine.
 - Different starting resources, roles, model response timing and incidents confound comparisons. Fixed-order interventions do not predict how models would respond in a fresh live run.
-
-## Next checkpoint: day 525 (pending)
-
-| Measure | Day 300 | Day 525 |
-| --- | ---: | --- |
-| Residents | 23 | Pending |
-| Households | 8 | Pending |
-| Living valley-born children | 0 | Pending |
-| Camps with at least seven whole days of food | 3 of 3 | Pending |
-| Food gifts since founding | 0 | Pending |
-| Founding goals met | 21 of 24 | Pending |
-
-Check births against the event records, distinguish migration from births and losses, and track aid, survival and goal completion. Then compare the new evidence with this frozen baseline. A separate future controlled study should vary visible health loss, named senders and direct requests independently, rotate model roles, and hold starting conditions fixed.

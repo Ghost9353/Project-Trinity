@@ -19,9 +19,13 @@ The public replay now checks 216 monthly decisions and 18 year-end town records.
 
 This case covers twelve months in the River valley. The checker reconstructs 36 public starting positions for hardware tests. Future comparisons will hold these inputs fixed, record time to the first valid decision, track failed attempts and disclose model placement. A rematch that lets decisions change is a separate experiment.
 
-## [Frontier Origins · Day 300](reports/frontier/8384/origins/)
+## [Frontier Origins · Three Minds, One Valley](reports/frontier/8384/origins/day-697/)
 
-This daily simulation is distinct from the six-year monthly campaign. The interim data include the day-300 census and 1,920 fixed-order counterfactuals. Keep the live world unchanged through the day-525 census; track births, survival, gifts and founding goals. In a separate controlled study, vary named senders, visible health loss and direct appeals independently, then rotate models through matched starting conditions. Treat the ongoing report as preliminary.
+The [day 525 census and day 697 follow-up](reports/frontier/8384/origins/day-697/Three-Minds-One-Valley-Day-697.pdf) are complete. In all 192 garden timing cases the valley reached 24/24. Only 21 avoided further deaths after day 300.
+
+- Leave the original world unchanged. Compare winter days 700–789 with days 335–424, then check the same residents at day 790 and the formal verdict at day 1,095. Track deaths, missed rations and who received food while short.
+- [Test winter forecasts separately](reports/frontier/8384/origins/day-697/NEXT.md). The planned pilot will compare 30 pairs of fresh decisions with or without a forecast. It has not run yet.
+- Later, test named senders, visibility of neighboring health and direct requests independently.
 
 ## 2027 research priorities (proposed)
 

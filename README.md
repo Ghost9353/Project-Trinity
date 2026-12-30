@@ -4,11 +4,11 @@
 
 I’m Nathan Gregg, a field service technician in Mississippi. I’m building three local assistants called Shadow, Nova and Rasputin. I want to see whether a question about a parts list can get a quick answer while two other jobs are running.
 
-## [Frontier Origins · Day 300 interim findings](reports/frontier/8384/origins/)
+## [Three Minds, One Valley · Frontier Origins, day 697](reports/frontier/8384/origins/day-697/)
 
-Three local 27B models directed a new settlement simulation. At day 300, the valley had 23 residents and eight households. Highridge suffered a food crisis; our fixed-order analysis tested 1,920 scenarios. Four combined aid-and-construction scenarios prevented all three recorded simulated deaths. The day-525 checkpoint is pending.
+Three local AI founders met all 24 settlement goals. Their valley had already lost 14 residents in one winter. I replayed 192 ways Shadow and Nova could have timed their garden work. **Every path reached 24/24 by day 697. Deaths after day 300 ranged from zero to 16.** These comparisons hold later orders fixed. The live study’s formal assessment is on day 1,095.
 
-[Explore the data and limitations](reports/frontier/8384/origins/) · [Download the replay matrix](reports/frontier/8384/origins/Highridge-8384-Replays.csv) · [Check the published table](reports/frontier/8384/origins/verify.py)
+[Explore the 192 replays](https://project-trinity-lab.enthusiasticherring32.chatgpt.site/#origins) · [Read the report (PDF)](reports/frontier/8384/origins/day-697/Three-Minds-One-Valley-Day-697.pdf) · [Check the data](reports/frontier/8384/origins/day-697/) · [Day 300 baseline](reports/frontier/8384/origins/#day-300-baseline)
 
 ## [Report 002 · Giving Nova priority](reports/002/)
 
